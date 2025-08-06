@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Basti Ki Pathshala Foundation</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background-color: #f9dc5c;
+    }
+    footer {
+      background-color: #f9dc5c;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="py-4 text-center">
+    <h1 class="display-5 fw-bold">Basti Ki Pathshala Foundation</h1>
+    <p class="lead">Empowering education at the grassroots level</p>
+  </header>
+
+  <!-- About Us Section -->
+  <section class="container my-5" id="about">
+    <h2 class="mb-3">About Us</h2>
+    <p>
+      Basti Ki Pathshala Foundation is a non-profit organization focused on
+      providing free and quality education to underprivileged children in urban slums.
+      We believe that education is the most powerful tool to break the cycle of poverty.
+    </p>
+  </section>
+
+  <!-- Volunteer Form -->
+  <section class="container my-5" id="volunteer">
+    <h2 class="mb-4">Volunteer with Us</h2>
+    <form onsubmit="handleSubmit(event)">
+      <div class="mb-3">
+        <label for="name" class="form-label">Your Name</label>
+        <input type="text" class="form-control" id="name" required />
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Your Email</label>
+        <input type="email" class="form-control" id="email" required />
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Why do you want to volunteer?</label>
+        <textarea class="form-control" id="message" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-warning text-white">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-3 mt-5">
+    <p>&copy; 2025 Basti Ki Pathshala Foundation</p>
+  </footer>
+
+  <script>
+    function handleSubmit(event) {
+      event.preventDefault();
+      alert('Thank you for volunteering! We will contact you soon.');
+      event.target.reset();
+    }
+  </script>
+</body>
+</html>
